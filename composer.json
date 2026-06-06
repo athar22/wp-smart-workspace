@@ -1,0 +1,28 @@
+{
+	"name": "wpsmart/workspace",
+	"type": "wordpress-plugin",
+	"description": "WP Smart Workspace — enterprise workspace primitives for WordPress.",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.0"
+	},
+	"require-dev": {
+		"phpunit/phpunit": "^9.6"
+	},
+	"autoload": {
+		"psr-4": {
+			"WPSmartWorkspace\\": "src/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"WPSmartWorkspace\\Tests\\": "tests/"
+		}
+	},
+	"config": {
+		"sort-packages": true,
+		"platform": {
+			"php": "8.0"
+		}
+	}
+}

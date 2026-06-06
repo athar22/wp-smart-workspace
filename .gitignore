@@ -1,0 +1,13 @@
+/vendor/
+/admin/node_modules/
+/admin/build/
+/blocks/node_modules/
+/blocks/build/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+composer.lock
+package-lock.json
+yarn.lock

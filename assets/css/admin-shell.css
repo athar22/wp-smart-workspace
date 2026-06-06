@@ -1,0 +1,33 @@
+/**
+ * Dashboard shell styling when React bundle is not yet built.
+ */
+
+.wpsmart-dashboard-root {
+	min-height: 200px;
+}
+
+.wpsmart-dashboard__kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 12px;
+	margin: 16px 0 24px;
+}
+
+.wpsmart-kpi {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 12px;
+	background: #fff;
+}
+
+.wpsmart-kpi__label {
+	display: block;
+	font-size: 12px;
+	text-transform: uppercase;
+	color: #646970;
+}
+
+.wpsmart-kpi__value {
+	font-size: 22px;
+	line-height: 1.2;
+}
